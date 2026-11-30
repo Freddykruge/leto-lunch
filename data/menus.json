@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-10T08:47:55.339Z",
+  "catalog": {
+    "restaurants": [
+      {
+        "id": "gorod",
+        "name": "Город 812",
+        "slug": "gorod-812",
+        "source": "https://foodparkleto.ru/articles/gorod-812-vse-po-400-%E2%82%BD/",
+        "page": "https://foodparkleto.ru/restaurants/gorod-812/",
+        "original": true
+      },
+      {
+        "id": "evrasia",
+        "name": "Евразия",
+        "slug": "evraziya",
+        "source": "https://evrasia.rest/menu/lanchi/",
+        "page": "https://foodparkleto.ru/restaurants/evraziya/",
+        "original": true
+      },
+      {
+        "id": "pahvala",
+        "name": "Пахвала & Вкусновица",
+        "slug": "chajhana-pahvala-vkusnovicza",
+        "source": "https://pahvala.ru/biznes-lanch-leto/",
+        "page": "https://foodparkleto.ru/restaurants/chajhana-pahvala-vkusnovicza/",
+        "original": true
+      },
+      {
+        "id": "steak",
+        "name": "Стейк Давай",
+        "slug": "stejk-davaj",
+        "source": "https://steakdavay.ru/mainapp/menu/",
+        "page": "https://foodparkleto.ru/restaurants/stejk-davaj/",
+        "original": true
+      },
+      {
+        "id": "apelsiniya",
+        "name": "Апельсиния",
+        "page": "https://foodparkleto.ru/restaurants/apelsiniya/",
+        "original": false
+      },
+      {
+        "id": "arabiya-haus",
+        "name": "Арабия Хаус",
+        "page": "https://foodparkleto.ru/restaurants/arabiya-haus/",
+        "original": false
+      },
+      {
+        "id": "burger-king",
+        "name": "Бургер Кинг",
+        "page": "https://foodparkleto.ru/restaurants/burger-king/",
+        "original": false
+      },
+      {
+        "id": "vkusno-i-tochka",
+        "name": "Вкусно — и точка",
+        "page": "https://foodparkleto.ru/restaurants/vkusno-i-tochka/",
+        "original": false
+      },
+      {
+        "id": "double-bubble-tea",
+        "name": "Дабл бабл ти",
+        "page": "https://foodparkleto.ru/restaurants/double-bubble-tea/",
+        "original": false
+      },
+      {
+        "id": "koreana-light",
+        "name": "Кореана Light",
+        "page": "https://foodparkleto.ru/restaurants/koreana-light/",
+        "original": false
+      },
+      {
+        "id": "krevetochnaya",
+        "name": "Креветочная",
+        "page": "https://foodparkleto.ru/restaurants/krevetochnaya/",
+        "original": false
+      },
+      {
+        "id": "kroshka-kartoshka",
+        "name": "Крошка Картошка",
+        "page": "https://foodparkleto.ru/restaurants/kroshka-kartoshka/",
+        "original": false
+      },
+      {
+        "id": "sinnabon",
+        "name": "Синнабон",
+        "page": "https://foodparkleto.ru/restaurants/sinnabon/",
+        "original": false
+      },
+      {
+        "id": "teremok",
+        "name": "Теремок",
+        "page": "https://foodparkleto.ru/restaurants/teremok/",
+        "original": false
+      },
+      {
+        "id": "teremok-konditerskaya",
+        "name": "Теремок Кондитерская",
+        "page": "https://foodparkleto.ru/restaurants/teremok-konditerskaya/",
+        "original": false
+      },
+      {
+        "id": "franklins-burger",
+        "name": "ФРАНКЛИНС БУРГЕР",
+        "page": "https://foodparkleto.ru/restaurants/franklins-burger/",
+        "original": false
+      },
+      {
+        "id": "frikadelnya",
+        "name": "Фрикадельня",
+        "page": "https://foodparkleto.ru/restaurants/frikadelnya/",
+        "original": false
+      },
+      {
+        "id": "khao-thai",
+        "name": "Khao Thai",
+        "page": "https://foodparkleto.ru/restaurants/khao-thai/",
+        "original": false
+      },
+      {
+        "id": "kimi-san",
+        "name": "KIMI-SAN",
+        "page": "https://foodparkleto.ru/restaurants/kimi-san/",
+        "original": false
+      },
+      {
+        "id": "ngon",
+        "name": "NGON",
+        "page": "https://foodparkleto.ru/restaurants/ngon/",
+        "original": false
+      },
+      {
+        "id": "rostics",
+        "name": "Rostic’s",
+        "page": "https://foodparkleto.ru/restaurants/rostics/",
+        "original": false
+      },
+      {
+        "id": "subway",
+        "name": "SBW",
+        "page": "https://foodparkleto.ru/restaurants/subway/",
+        "original": false
+      }
+    ],
+    "checkedAt": "2026-11-10T08:48:01.507Z",
+    "status": "loaded",
+    "source": "https://foodparkleto.ru/restaurants/",
+    "lastAttemptAt": "2026-11-10T08:47:55.339Z"
+  },
+  "menus": {
+    "pahvala": {
+      "source": "https://pahvala.ru/biznes-lanch-leto/",
+      "status": "undated",
+      "offers": [
+        {
+          "title": "ВКУСНЫЙ ОБЕД",
+          "price": 370,
+          "detail": "Салат дня, суп дня, лепешка, чай"
+        },
+        {
+          "title": "ПАХВАЛЬНЫЙ ОБЕД",
+          "price": 480,
+          "detail": "Салат ИЛИ суп дня, постоянное горячее ИЛИ горячее дня, лепёшка, чай"
+        },
+        {
+          "title": "ПАХВАЛЬНО-ВКУСНЫЙ ОБЕД",
+          "price": 590,
+          "detail": "Салат дня, суп дня, постоянное горячее ИЛИ горячее дня, лепёшка, чай"
+        }
+      ],
+      "message": "Опубликованные цены комплектов без подтверждения срока действия. Меню на сегодняшнюю дату автоматически не подтверждается; салат, суп и горячее дня не подставляются. Смотрите календарь и часы на странице ресторана.",
+      "checkedAt": "2026-11-10T08:48:01.474Z",
+      "lastAttemptAt": "2026-11-10T08:47:55.339Z"
+    },
+    "gorod": {
+      "source": "https://foodparkleto.ru/articles/gorod-812-vse-po-400-%E2%82%BD/",
+      "status": "published",
+      "offers": [
+        {
+          "title": "Фиксированная цена за блюдо",
+          "price": 400,
+          "detail": "Кроме раздела specials. Это цена отдельного блюда, а не комплексного ланча."
+        }
+      ],
+      "message": "Цена загружена со страницы FOOD PARK «Лето». Состав отдельного бизнес-ланча не подтверждён.",
+      "checkedAt": "2026-11-10T08:48:02.765Z",
+      "menuPage": "https://gorod812-cafe.ru/main-menu",
+      "lastAttemptAt": "2026-11-10T08:47:55.339Z"
+    },
+    "steak": {
+      "source": "https://steakdavay.ru/mainapp/menu/",
+      "status": "published",
+      "offers": [
+        {
+          "title": "Ланч в файле сети",
+          "price": 380,
+          "detail": "До 17:00, по одному блюду из каждого раздела. В файле нет даты и привязки к «Лето»."
+        }
+      ],
+      "message": "Опубликованное меню сети. Срок действия и применимость к филиалу в ТРК «Лето» не подтверждены. Наличие блюд уточняйте в ресторане.",
+      "checkedAt": "2026-11-10T08:48:01.669Z",
+      "asset": "https://steakdavay.ru/static/lunch.jpg",
+      "assetType": "image/jpeg",
+      "reviewedAt": "2026-11-10",
+      "weekly": [
+        "Столичный или витаминный салат; борщ или суп с фрикадельками; лазанья с курицей или картофельная запеканка с грибами.",
+        "Цезарь или овощной салат; суп с фрикадельками или гороховый; шаверма с курицей или колбаски с пюре.",
+        "Винегрет или салат с вешенками; харчо или суточные щи; зразы с гречкой или куриные котлеты с пюре.",
+        "Овощной салат или салат с вешенками; гороховый суп или суточные щи; карбонара или горбуша с пюре.",
+        "Столичный или витаминный салат; харчо или борщ; куриные котлеты с пюре или картофельная запеканка с грибами."
+      ],
+      "lastAttemptAt": "2026-11-10T08:47:55.339Z"
+    },
+    "evrasia": {
+      "source": "https://evrasia.rest/menu/lanchi/",
+      "status": "published",
+      "offers": [
+        {
+          "title": "Ланч дня",
+          "price": 495,
+          "detail": "Будни, с открытия до 16:00. Напиток отдельно — 95 ₽."
+        }
+      ],
+      "message": "Опубликованное меню сети. Срок действия и применимость к филиалу в ТРК «Лето» не подтверждены. Наличие блюд уточняйте в ресторане.",
+      "checkedAt": "2026-11-10T08:48:06.039Z",
+      "asset": "https://evrasia.rest/menu/lanchi/",
+      "assetType": "application/pdf",
+      "reviewedAt": "2026-11-10",
+      "weekly": [
+        "Чечевичный крем-суп; куриный шашлычок с картофелем беби; Цезарь с курицей.",
+        "Борщ с курицей; куриный шницель с картофелем Айдахо; дачный салат.",
+        "Суп с куриными фрикадельками; бургер с курицей в панко и коул слоу; винегрет.",
+        "Суточные щи с курицей; рыбная котлета с рисом и тартаром; азиатский салат.",
+        "Рыбный суп по-итальянски; котлета из индейки с пюре; крабовый салат."
+      ],
+      "lastAttemptAt": "2026-11-10T08:47:55.339Z"
+    }
+  }
+}
