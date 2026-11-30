@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T18:57:51.476Z",
+  "generatedAt": "2026-11-30T19:00:21.677Z",
   "catalog": {
     "restaurants": [
       {
@@ -144,10 +144,10 @@
         "original": false
       }
     ],
-    "checkedAt": "2026-11-30T18:57:55.276Z",
+    "checkedAt": "2026-11-30T19:00:23.412Z",
     "status": "loaded",
     "source": "https://foodparkleto.ru/restaurants/",
-    "lastAttemptAt": "2026-11-30T18:57:51.476Z"
+    "lastAttemptAt": "2026-11-30T19:00:21.677Z"
   },
   "menus": {
     "pahvala": {
@@ -171,8 +171,8 @@
         }
       ],
       "message": "Опубликованные цены комплектов без подтверждения срока действия. Меню на сегодняшнюю дату автоматически не подтверждается; салат, суп и горячее дня не подставляются. Смотрите календарь и часы на странице ресторана.",
-      "checkedAt": "2026-11-30T18:57:55.765Z",
-      "lastAttemptAt": "2026-11-30T18:57:51.476Z"
+      "checkedAt": "2026-11-30T19:00:23.327Z",
+      "lastAttemptAt": "2026-11-30T19:00:21.677Z"
     },
     "gorod": {
       "source": "https://foodparkleto.ru/articles/gorod-812-vse-po-400-%E2%82%BD/",
@@ -185,19 +185,19 @@
         }
       ],
       "message": "Цена загружена со страницы FOOD PARK «Лето». Состав отдельного бизнес-ланча не подтверждён.",
-      "checkedAt": "2026-11-30T18:57:53.870Z",
+      "checkedAt": "2026-11-30T19:00:23.289Z",
       "menuPage": "https://gorod812-cafe.ru/main-menu",
-      "lastAttemptAt": "2026-11-30T18:57:51.476Z"
+      "lastAttemptAt": "2026-11-30T19:00:21.677Z"
     },
     "steak": {
       "source": "https://steakdavay.ru/mainapp/menu/",
       "status": "changed",
       "offers": [],
       "message": "Источник опубликовал другой файл. Прежние цены и расшифровка скрыты. Смотрите загруженный оригинал; дата действия и филиал требуют проверки.",
-      "checkedAt": "2026-11-30T18:57:53.466Z",
+      "checkedAt": "2026-11-30T19:00:23.635Z",
       "asset": "https://steakdavay.ru/static/lunch.jpg",
       "assetType": "image/jpeg",
-      "lastAttemptAt": "2026-11-30T18:57:51.476Z"
+      "lastAttemptAt": "2026-11-30T19:00:21.677Z"
     },
     "evrasia": {
       "source": "https://evrasia.rest/menu/lanchi/",
@@ -210,7 +210,7 @@
         }
       ],
       "message": "Опубликованное меню сети. Срок действия и применимость к филиалу в ТРК «Лето» не подтверждены. Наличие блюд уточняйте в ресторане.",
-      "checkedAt": "2026-11-30T18:57:54.022Z",
+      "checkedAt": "2026-11-30T19:00:24.277Z",
       "asset": "https://evrasia.rest/menu/lanchi/",
       "assetType": "application/pdf",
       "reviewedAt": "2026-11-10",
@@ -221,7 +221,7 @@
         "Суточные щи с курицей; рыбная котлета с рисом и тартаром; азиатский салат.",
         "Рыбный суп по-итальянски; котлета из индейки с пюре; крабовый салат."
       ],
-      "lastAttemptAt": "2026-11-30T18:57:51.476Z"
+      "lastAttemptAt": "2026-11-30T19:00:21.677Z"
     }
   }
 }
