@@ -1,5 +1,5 @@
 import { readFile, mkdir, writeFile, rename } from 'node:fs/promises';
-import { catalog, menu } from '../lib/sources.mjs';
+import { catalog, menu, menuIds } from '../lib/sources.mjs';
 import { mergeMenu } from '../lib/snapshot.mjs';
 const target = new URL('../data/menus.json', import.meta.url);
 let previous = null;
@@ -8,7 +8,7 @@ catch (error) { if (error.code !== 'ENOENT') throw error; }
 const attemptedAt = new Date().toISOString();
 const [freshCatalog, menus] = await Promise.all([
   catalog(true),
-  Promise.all(['pahvala', 'gorod', 'steak', 'evrasia'].map(async id => [id, await menu(id, true)]))
+  Promise.all(menuIds.map(async id => [id, await menu(id, true)]))
 ]);
 const currentCatalog = freshCatalog.status !== 'loaded' && previous?.catalog?.checkedAt
   ? { ...previous.catalog, status: 'stale', message: 'Последняя загрузка каталога не удалась. Показан список предыдущей успешной проверки.' }
