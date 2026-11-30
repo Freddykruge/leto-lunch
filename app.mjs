@@ -49,15 +49,16 @@ async function loadCatalog() {
 }
 function renderMenu(r,data) {
  const root=$('details');root.replaceChildren(element('h3',r.name));
- const labels={published:'Данные опубликованного источника',undated:'Дата действия не подтверждена',changed:'Файл меню изменился',unavailable:'Не удалось подтвердить',unknown:'Нет проверенного меню',stale:'Последняя проверка не удалась'};
+ const labels={published:'Данные опубликованного источника',conflict:'Источники указывают разные цены',undated:'Дата действия не подтверждена',changed:'Файл меню изменился',unavailable:'Не удалось подтвердить',unknown:'Ланч не подтверждён',stale:'Последняя проверка не удалась','check-branch':'Цену уточни в филиале','menu-link':'Официальное меню'};
  root.append(element('span',labels[data.status]||'Требуется проверка','badge'));
  if(data.checkedAt){root.append(element('p','Источник получен: '+formatTime(data.checkedAt),'muted'));const age=dataAgeMessage(data.checkedAt);if(age)root.append(element('p',age,'notice'));}
- if(data.lastAttemptAt)root.append(element('p','Последняя попытка проверки: '+formatTime(data.lastAttemptAt),'muted'));
+ if(data.lastAttemptAt&&!['check-branch','menu-link'].includes(data.status))root.append(element('p','Последняя попытка проверки: '+formatTime(data.lastAttemptAt),'muted'));
  root.append(element('p',data.message,'notice'));
  for(const offer of data.offers||[]) { const block=element('div',undefined,'offer');block.append(element('strong',offer.title));if(Number.isFinite(offer.price))block.append(element('span',offer.price.toLocaleString('ru-RU')+' ₽','price'));block.append(element('p',offer.detail));root.append(block); }
  root.append(link('Страница заведения ↗',r.page));
  if(data.source)root.append(link('Официальный источник ↗',data.source));
- if(data.menuPage)root.append(link('Основное меню ↗',data.menuPage));
+ if(data.menuPage)root.append(link(data.menuLabel||'Основное меню ↗',data.menuPage));
+ if(data.comparison)root.append(link('Источник ТРК для сравнения ↗',data.comparison.source));
  if(data.asset) {root.append(element('p','Оригинал ниже загружается напрямую с сайта ресторана и может отличаться от сохранённой расшифровки. Если предпросмотр недоступен, открой ссылку.','muted'));root.append(link('Открыть оригинал меню ↗',data.asset));const preview=element('div',undefined,'preview');
   if(data.assetType==='application/pdf'){const frame=element('iframe');frame.src=data.asset;frame.title='Опубликованное меню ланчей — '+r.name;preview.append(frame);}else{const image=element('img');image.src=data.asset;image.alt='Опубликованное меню ланчей — '+r.name;image.addEventListener('error',()=>{preview.textContent='Изображение не загрузилось. Открой официальный источник.';});preview.append(image);}root.append(preview);
  }
